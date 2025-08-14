@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1 class="cabecalho__titulo">Meu Portfólio</h1>
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__links" href="#sobre" id="link-sobre">Sobre</a>
+            <a class="cabecalho__menu__links" href="#projetos">Projetos</a>
+            <a class="cabecalho__menu__links" href="#contato">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <section class="sobre" id="sobre">
+            <h2 class="sobre__titulo">Sobre Mim</h2>
+            <div class="sobre__conteudo">
+                <img class="sobre__conteudo__imagem" src="img/foto-arthur.jpg" alt="foto de Arthur">
+                <p class="sobre__conteudo__apresentacao">
+                    Olá, eu sou Arthur Rodrigues, um estudante de curso técnico profissionalizante em desenvolvimento de sistemas, estudo programação a mais ou menos 9 meses, tenho uma leve experiência com PHP e estou estudando Front-end no momento.
+                </p>
+            </div>
+        </section>
+        
+        <section class="projetos" id="projetos">
+            <h2 class="projetos__titulo">Projetos</h2>
+            <div class="projetos__cards">
+                <a class="projetos__cards__link" href="https://github.com/Arthur-Rodriguess/to-do-list" target="_blank">
+                    <div class="projetos__cards__card">
+                        <img class="projetos__cards__card__imagem" src="img/projeto-to-do-list.png" alt="projeto de uma to-do-list" width="300px" loading="lazy">
+                        <h3 class="projetos__cards__card__titulo">To-do-list</h3>
+                        <p class="projetos__cards__card__texto">
+                            CRUD com tarefas armazenadas em JSON, feito com PHP, HTML e CSS
+                        </p>
+                    </div>
+                </a>
+                <a class="projetos__cards__link" href="https://github.com/Arthur-Rodriguess/Biblioteca-POO" target="_blank">
+                    <div class="projetos__cards__card">
+                        <img class="projetos__cards__card__imagem" src="img/projeto-biblioteca-poo.png" alt="projeto de uma biblioteca com POO" width="300px" height="168px" loading="lazy">
+                        <h3 class="projetos__cards__card__titulo">Biblioteca POO</h3>
+                        <p class="projetos__cards__card__texto">
+                            Sistema simples para abordar conceitos fundamentais da Orientação a Objetos
+                        </p>
+                    </div>
+                </a>
+                <a class="projetos__cards__link" href="https://github.com/Arthur-Rodriguess/DevLinks" target="_blank">
+                    <div class="projetos__cards__card">
+                        <img class="projetos__cards__card__imagem" src="img/projeto-dev-links.png" alt="Projeto de um hub de links" width="300px" loading="lazy">
+                        <h3 class="projetos__cards__card__titulo">Dev Links</h3>
+                        <p class="projetos__cards__card__texto">
+                            Um hub de links simples, com HTML, CSS e Javascript
+                        </p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <h2 class="contato__titulo">Contato</h2>
+            <div class="contato__links">
+                <a href="https://www.linkedin.com/in/arthur-rodrigues-216ab9310" class="contato__links__link" target="_blank">
+                    <div class="contato__links__link__conteudo">
+                        <img class="contato__links__link__conteudo__imagem" src="assets/linkedin-logo.png" width="90px">
+                        Linkedin
+                    </div>
+                </a>
+                <a href="https://github.com/Arthur-Rodriguess" class="contato__links__link" target="_blank">
+                    <div class="contato__links__link__conteudo">
+                        <img class="contato__links__link__conteudo__imagem" src="assets/github-logo.png" width="90px">
+                        Github
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/arthur_rodrigues1503/" class="contato__links__link" target="_blank">
+                    <div class="contato__links__link__conteudo">
+                        <img class="contato__links__link__conteudo__imagem" src="assets/instagram-logo.png" width="90px">
+                        Instagram
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p class="rodape__texto">feito com carinho por <span class="rodape__texto__nome">Arthur Rodrigues</span></p>
+    </footer>
+</body>
+</html>
