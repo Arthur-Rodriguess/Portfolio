@@ -26,7 +26,8 @@ main {
     display: flex;
     justify-content: space-between;
     background-color: #5c5c5c;
-    padding: 20px 50px;
+    flex-direction: column;
+    padding: 10px 20px;
     align-items: center;
     font-family: "Ubuntu", sans-serif;
     font-weight: 600;
@@ -39,19 +40,21 @@ main {
 
 .cabecalho__menu {
     display: flex;
-    gap: 16px;
+    gap: 10px;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
 .cabecalho__menu__links {
-    font-size: 18px;
+    font-size: 16px;
     text-decoration: none;
     color: black;
+    padding: 8px 12px;
     transition: 0.3s;
 }
 
 .cabecalho__menu__links:hover {
-    transform: scale(1.1);
+    transform: scale(1.05);
     text-decoration: underline solid 2px;
 }
 
@@ -60,24 +63,14 @@ main {
     flex-direction: column;
     background-color: #5c5c5c;
     padding: 20px;
-    margin: auto;
+    margin: 100px auto 0 auto;
     border-radius: 10px;
-    width: 600px;
+    width: 90%;
     gap: 10px;
     align-items: center;
     scroll-margin-top: 130px;
     margin-top: 130px;
     transition: 0.3s;
-}
-
-.sobre__titulo {
-    font-family: "Ubuntu", sans-serif;
-}
-
-.sobre__conteudo {
-    display: flex;
-    align-items: center;
-    gap: 30px;
 }
 
 .sobre:hover {
@@ -86,14 +79,34 @@ main {
     position: relative;
     box-shadow: 0 0 10px rgb(255, 255, 255, 0.5);
 }
+.sobre__titulo {
+    font-family: "Ubuntu", sans-serif;
+}
+
+.sobre__conteudo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    align-items: center;
+    gap: 30px;
+}
+
+.sobre__conteudo__imagem {
+    max-width: 200px;
+    height: auto;
+}
+
+.sobre__conteudo__apresentacao {
+    text-align: center;
+}
 
 .projetos {
     display: flex;
+    flex-direction: column;
     background-color: #5c5c5c;
-    width: 1200px;
+    width: 90%;
     margin: auto;
     padding: 20px;
-    flex-direction: column;
     border-radius: 10px;
     scroll-margin-top: 130px;
     transition: 0.3s;
@@ -106,22 +119,27 @@ main {
 
 .projetos__cards {
     display: flex;
+    flex-direction: column;
     gap: 20px;
     margin: 20px 0;
-    justify-content: center;
+    align-items: center;
 }
 
 .projetos__cards__card {
     display: flex;
     flex-direction: column;
     background-color: #e2e2e2;
-    width: 350px;
+    width: 300px;
     padding: 20px;
     border-radius: 10px;
     align-items: center;
     gap: 10px;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
     transition: 0.3s;
+}
+
+.projetos__cards__card__imagem {
+    width: 100%;
 }
 
 .projetos__cards__card:hover {
@@ -131,13 +149,15 @@ main {
 
 .projetos__cards__link {
     display: flex;
+    width: 100%;
+    justify-content: center;
     text-decoration: none;
     color: black;
 }
 
 .contato {
     background-color: #5c5c5c;
-    width: 600px;
+    width: 90%;
     display: flex;
     flex-direction: column;
     margin: auto;
@@ -146,6 +166,7 @@ main {
     align-items: center;
     padding: 20px;
     gap: 20px;
+    padding-bottom: 40px;
 }
 
 .contato__titulo {
@@ -154,7 +175,9 @@ main {
 
 .contato__links {
     display: flex;
-    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
 
 .contato__links__link {
@@ -165,9 +188,14 @@ main {
 .contato__links__link__conteudo {
     display: flex;
     flex-direction: column;
+    align-items: center;
     text-align: center;
     gap: 5px;
     transition: 0.2s;
+}
+
+.contato__links__link__conteudo__imagem {
+    width: 25%;
 }
 
 .contato__links__link__conteudo:hover {
@@ -185,4 +213,59 @@ main {
 
 .rodape__texto__nome {
     color: white;
+}
+
+@media (min-width: 768px) {
+    .cabecalho {
+        display: flex;
+        flex-direction: row;
+        padding: 20px 50px;
+    }
+
+    .cabecalho__menu {
+        gap: 16px;
+    }
+
+    .cabecalho__menu__links {
+        font-size: 18px;
+        padding: 0;
+    }
+
+    .sobre {
+        margin: auto;
+        width: 600px;
+        margin-top: 130px;
+    }
+    
+    .sobre__conteudo {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .sobre__conteudo__apresentacao {
+        text-align: left;
+    }
+
+    .projetos__cards {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .contato {
+        width: 600px;
+    }
+
+    .contato__links {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .contato__links__link__conteudo {
+        width: 150px;
+    }
+
+    .contato__links__link__conteudo__imagem {
+        width: 65%;
+    }
 }
