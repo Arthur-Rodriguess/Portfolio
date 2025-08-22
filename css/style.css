@@ -123,9 +123,13 @@ main {
     gap: 20px;
     margin: 20px 0;
     align-items: center;
+    align-items: stretch;
 }
 
 .projetos__cards__card {
+    flex: 0 1 300px;
+    max-width: 300px;
+    height: 100%;
     display: flex;
     flex-direction: column;
     background-color: #e2e2e2;
@@ -133,6 +137,7 @@ main {
     padding: 20px;
     border-radius: 10px;
     align-items: center;
+    justify-content: space-between;
     gap: 10px;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
     transition: 0.3s;
@@ -204,6 +209,7 @@ main {
 }
 
 .rodape {
+    padding: 1%;
     background-color: #5c5c5c;
 }
 
@@ -250,6 +256,10 @@ main {
         flex-direction: row;
         justify-content: center;
         flex-wrap: wrap;
+    }
+
+    .projetos__cards__link {
+        width: auto;
     }
 
     .contato {
